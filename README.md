@@ -50,17 +50,17 @@ When viewed in Windows Explorer, **Munshi is always just one single, self-contai
 
 ## ⚡ Features
 
-* 🏷️ **F2 Rename Workflow:** Explorer filename is the current status.
-* ⏱️ **Historical Durations & Active Age:** Automatically shows how long past states lasted (`(2d)`, `(6h)`, `(24m)`) and how long the current status has been sitting (`[4h ago]`).
-* 📝 **One-Line Notes (`[N]`):** Append annotations directly to any stage without extra files.
-* 📋 **Copy to Clipboard (`[C]`):** Instantly copy your entire audit log for status emails or Slack chats.
-* ⏪ **Undo (`[U]`):** Accidentally logged a typo? Undo pops the last entry off the timeline.
-* 🐣 **Self-Replicating (`[R]`):** Spawn a fresh, zero-history tracker right in the same folder for a new project or tender.
-* 🎨 **Cascade Waterfall Themes (`[T]`):** 4 custom-crafted 24-bit TrueColor themes with a cinematic 35ms line-by-line reveal animation:
-  * **Forest** (Mint aqua & fern)
-  * **Blood** (Crimson dark & salmon)
-  * **Viz** (Monokai electric cyan & lime)
-  * **Dawn** (Ryu terra cotta & warm ochre)
+*  **F2 Rename Workflow:** Explorer filename is the current status.
+*  **Historical Durations & Active Age:** Automatically shows how long past states lasted (`(2d)`, `(6h)`, `(24m)`) and how long the current status has been sitting (`[4h ago]`).
+*  **One-Line Notes (`[N]`):** Append annotations directly to any stage without extra files.
+*  **Copy to Clipboard (`[C]`):** Instantly copy your entire audit log for status emails or Slack chats.
+*  **Undo (`[U]`):** Accidentally logged a typo? Undo pops the last entry off the timeline.
+*  **Self-Replicating (`[R]`):** Spawn a fresh, zero-history tracker right in the same folder for a new project or tender.
+*  **Cascade Waterfall Themes (`[T]`):** 4 custom-crafted 24-bit TrueColor themes with a cinematic 35ms line-by-line reveal animation:
+  * **Forest**
+  * **Blood**
+  * **Viz** 
+  * **Dawn**
 
 ---
 
