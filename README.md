@@ -97,4 +97,4 @@ When viewed in Windows Explorer, **Munshi is always just one single, self-contai
 
 ## 📄 License
 
-[MIT](LICENSE) © 2026
+[MIT License](https://opensource.org/licenses/MIT) © 2026
